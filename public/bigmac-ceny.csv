@@ -1,0 +1,1331 @@
+date,country,local_price
+2000-04-01,Argentina,2.5
+2000-04-01,Australia,2.59
+2000-04-01,Brazil,2.95
+2000-04-01,Canada,2.85
+2000-04-01,Switzerland,5.9
+2000-04-01,Chile,1260.0
+2000-04-01,China,9.9
+2000-04-01,Czech Republic,54.37
+2000-04-01,Denmark,24.75
+2000-04-01,Euro area,2.56
+2000-04-01,Britain,1.9
+2000-04-01,Hong Kong,10.2
+2000-04-01,Hungary,339.0
+2000-04-01,Indonesia,14500.0
+2000-04-01,Israel,14.5
+2000-04-01,Japan,294.0
+2000-04-01,South Korea,3000.0
+2000-04-01,Mexico,20.9
+2000-04-01,Malaysia,4.52
+2000-04-01,New Zealand,3.4
+2000-04-01,Poland,5.5
+2000-04-01,Russia,39.5
+2000-04-01,Singapore,3.2
+2000-04-01,Sweden,24.0
+2000-04-01,Thailand,55.0
+2000-04-01,Taiwan,70.0
+2000-04-01,United States,2.51
+2000-04-01,South Africa,9.0
+2001-04-01,Argentina,2.5
+2001-04-01,Australia,3.0
+2001-04-01,Brazil,3.6
+2001-04-01,Canada,3.33
+2001-04-01,Switzerland,6.3
+2001-04-01,Chile,1260.0
+2001-04-01,China,9.9
+2001-04-01,Czech Republic,56.0
+2001-04-01,Denmark,24.75
+2001-04-01,Euro area,2.57
+2001-04-01,Britain,1.99
+2001-04-01,Hong Kong,10.7
+2001-04-01,Hungary,399.0
+2001-04-01,Indonesia,14700.0
+2001-04-01,Japan,294.0
+2001-04-01,South Korea,3000.0
+2001-04-01,Mexico,21.9
+2001-04-01,Malaysia,4.52
+2001-04-01,New Zealand,3.6
+2001-04-01,Philippines,59.0
+2001-04-01,Poland,5.9
+2001-04-01,Russia,35.0
+2001-04-01,Singapore,3.3
+2001-04-01,Sweden,24.0
+2001-04-01,Thailand,55.0
+2001-04-01,Taiwan,70.0
+2001-04-01,United States,2.54
+2001-04-01,South Africa,9.7
+2002-04-01,Argentina,2.5
+2002-04-01,Australia,3.0
+2002-04-01,Brazil,3.6
+2002-04-01,Canada,3.33
+2002-04-01,Switzerland,6.3
+2002-04-01,Chile,1400.0
+2002-04-01,China,10.5
+2002-04-01,Czech Republic,56.28
+2002-04-01,Denmark,24.75
+2002-04-01,Euro area,2.67
+2002-04-01,Britain,1.99
+2002-04-01,Hong Kong,11.2
+2002-04-01,Hungary,459.0
+2002-04-01,Indonesia,16000.0
+2002-04-01,Israel,12.0
+2002-04-01,Japan,262.0
+2002-04-01,South Korea,3100.0
+2002-04-01,Mexico,21.9
+2002-04-01,Malaysia,5.04
+2002-04-01,Norway,35.0
+2002-04-01,New Zealand,3.6
+2002-04-01,Peru,8.5
+2002-04-01,Philippines,65.0
+2002-04-01,Poland,5.9
+2002-04-01,Russia,39.0
+2002-04-01,Singapore,3.3
+2002-04-01,Sweden,26.0
+2002-04-01,Thailand,55.0
+2002-04-01,Turkey,4000000.0
+2002-04-01,Taiwan,70.0
+2002-04-01,United States,2.49
+2002-04-01,South Africa,9.7
+2003-04-01,Argentina,4.1
+2003-04-01,Australia,3.0
+2003-04-01,Brazil,4.55
+2003-04-01,Canada,3.2
+2003-04-01,Switzerland,6.3
+2003-04-01,Chile,1400.0
+2003-04-01,China,9.9
+2003-04-01,Czech Republic,56.57
+2003-04-01,Denmark,27.75
+2003-04-01,Egypt,8.0
+2003-04-01,Euro area,2.71
+2003-04-01,Britain,1.99
+2003-04-01,Hong Kong,11.5
+2003-04-01,Hungary,490.0
+2003-04-01,Indonesia,16100.0
+2003-04-01,Japan,262.0
+2003-04-01,South Korea,3300.0
+2003-04-01,Mexico,23.0
+2003-04-01,Malaysia,5.04
+2003-04-01,New Zealand,3.95
+2003-04-01,Peru,7.9
+2003-04-01,Philippines,65.0
+2003-04-01,Poland,6.3
+2003-04-01,Russia,41.0
+2003-04-01,Singapore,3.3
+2003-04-01,Sweden,30.0
+2003-04-01,Thailand,59.0
+2003-04-01,Turkey,3750000.0
+2003-04-01,Taiwan,70.0
+2003-04-01,United States,2.71
+2003-04-01,South Africa,13.95
+2004-05-01,Argentina,4.36
+2004-05-01,Australia,3.25
+2004-05-01,Brazil,5.4
+2004-05-01,Canada,3.19
+2004-05-01,Switzerland,6.3
+2004-05-01,Chile,1400.0
+2004-05-01,China,10.4
+2004-05-01,Colombia,6500.0
+2004-05-01,Costa Rica,1130.0
+2004-05-01,Czech Republic,56.42
+2004-05-01,Denmark,27.75
+2004-05-01,Egypt,10.0
+2004-05-01,Euro area,2.74
+2004-05-01,Britain,1.88
+2004-05-01,Hong Kong,12.0
+2004-05-01,Hungary,530.0
+2004-05-01,Indonesia,16100.0
+2004-05-01,Japan,262.0
+2004-05-01,South Korea,3200.0
+2004-05-01,Sri Lanka,140.0
+2004-05-01,Mexico,24.0
+2004-05-01,Malaysia,5.04
+2004-05-01,Norway,35.5
+2004-05-01,New Zealand,4.35
+2004-05-01,Pakistan,110.0
+2004-05-01,Peru,8.99
+2004-05-01,Philippines,69.0
+2004-05-01,Poland,6.3
+2004-05-01,Russia,42.0
+2004-05-01,Saudi Arabia,2.4
+2004-05-01,Singapore,3.3
+2004-05-01,Sweden,30.0
+2004-05-01,Thailand,59.0
+2004-05-01,Turkey,3950000.0
+2004-05-01,Taiwan,75.0
+2004-05-01,Ukraine,7.25
+2004-05-01,Uruguay,29.8
+2004-05-01,United States,2.9
+2004-05-01,South Africa,12.4
+2005-06-01,UAE,9.0
+2005-06-01,Argentina,4.75
+2005-06-01,Australia,3.25
+2005-06-01,Brazil,5.9
+2005-06-01,Canada,3.28
+2005-06-01,Switzerland,6.3
+2005-06-01,Chile,1500.0
+2005-06-01,China,10.5
+2005-06-01,Colombia,6500.0
+2005-06-01,Costa Rica,1130.0
+2005-06-01,Czech Republic,56.42
+2005-06-01,Denmark,27.75
+2005-06-01,Egypt,9.0
+2005-06-01,Euro area,2.92
+2005-06-01,Britain,1.88
+2005-06-01,Hong Kong,12.0
+2005-06-01,Hungary,530.0
+2005-06-01,Indonesia,14600.0
+2005-06-01,Japan,250.0
+2005-06-01,South Korea,2500.0
+2005-06-01,Sri Lanka,175.0
+2005-06-01,Mexico,28.0
+2005-06-01,Malaysia,5.25
+2005-06-01,Norway,39.0
+2005-06-01,New Zealand,4.45
+2005-06-01,Pakistan,130.0
+2005-06-01,Peru,8.99
+2005-06-01,Philippines,80.0
+2005-06-01,Poland,6.5
+2005-06-01,Russia,42.0
+2005-06-01,Saudi Arabia,9.0
+2005-06-01,Singapore,3.6
+2005-06-01,Sweden,31.0
+2005-06-01,Thailand,60.0
+2005-06-01,Turkey,4.0
+2005-06-01,Taiwan,75.0
+2005-06-01,Ukraine,7.25
+2005-06-01,Uruguay,44.0
+2005-06-01,United States,3.06
+2005-06-01,South Africa,13.95
+2006-01-01,Argentina,4.75
+2006-01-01,Australia,3.25
+2006-01-01,Brazil,6.2
+2006-01-01,Canada,3.52
+2006-01-01,Switzerland,6.3
+2006-01-01,Chile,1560.0
+2006-01-01,China,10.5
+2006-01-01,Czech Republic,62.0
+2006-01-01,Denmark,27.75
+2006-01-01,Egypt,9.25
+2006-01-01,Euro area,2.91
+2006-01-01,Britain,1.88
+2006-01-01,Hong Kong,12.0
+2006-01-01,Hungary,560.0
+2006-01-01,Indonesia,14600.0
+2006-01-01,Japan,250.0
+2006-01-01,South Korea,2500.0
+2006-01-01,Mexico,28.0
+2006-01-01,Malaysia,5.5
+2006-01-01,New Zealand,4.45
+2006-01-01,Peru,9.5
+2006-01-01,Philippines,82.0
+2006-01-01,Poland,6.5
+2006-01-01,Russia,46.0
+2006-01-01,Singapore,3.6
+2006-01-01,Sweden,33.0
+2006-01-01,Thailand,60.0
+2006-01-01,Turkey,4.1
+2006-01-01,Taiwan,75.0
+2006-01-01,United States,3.15
+2006-01-01,South Africa,13.95
+2006-05-01,UAE,9.0
+2006-05-01,Argentina,7.0
+2006-05-01,Australia,3.25
+2006-05-01,Brazil,6.4
+2006-05-01,Canada,3.52
+2006-05-01,Switzerland,6.3
+2006-05-01,Chile,1560.0
+2006-05-01,China,10.5
+2006-05-01,Colombia,6500.0
+2006-05-01,Costa Rica,1130.0
+2006-05-01,Czech Republic,59.05
+2006-05-01,Denmark,27.75
+2006-05-01,Egypt,9.5
+2006-05-01,Euro area,2.9395735289999996
+2006-05-01,Britain,1.94
+2006-05-01,Hong Kong,12.0
+2006-05-01,Hungary,560.0
+2006-05-01,Indonesia,14600.0
+2006-05-01,Japan,250.0
+2006-05-01,South Korea,2500.0
+2006-05-01,Sri Lanka,190.0
+2006-05-01,Mexico,29.0
+2006-05-01,Malaysia,5.5
+2006-05-01,Norway,43.0
+2006-05-01,New Zealand,4.45
+2006-05-01,Pakistan,130.0
+2006-05-01,Peru,9.5
+2006-05-01,Philippines,85.0
+2006-05-01,Poland,6.5
+2006-05-01,Russia,48.0
+2006-05-01,Saudi Arabia,9.0
+2006-05-01,Singapore,3.6
+2006-05-01,Sweden,33.0
+2006-05-01,Thailand,60.0
+2006-05-01,Turkey,4.2
+2006-05-01,Taiwan,75.0
+2006-05-01,Ukraine,8.5
+2006-05-01,Uruguay,42.28
+2006-05-01,United States,3.1
+2006-05-01,South Africa,13.95
+2007-01-01,UAE,10.0
+2007-01-01,Argentina,8.25
+2007-01-01,Australia,3.45
+2007-01-01,Brazil,6.4
+2007-01-01,Canada,3.63
+2007-01-01,Switzerland,6.3
+2007-01-01,Chile,1670.0
+2007-01-01,China,11.0
+2007-01-01,Colombia,6900.0
+2007-01-01,Costa Rica,1130.0
+2007-01-01,Czech Republic,52.1
+2007-01-01,Denmark,27.75
+2007-01-01,Egypt,9.09
+2007-01-01,Euro area,2.94
+2007-01-01,Britain,1.94
+2007-01-01,Hong Kong,12.0
+2007-01-01,Hungary,590.0
+2007-01-01,Indonesia,15900.0
+2007-01-01,Japan,280.0
+2007-01-01,South Korea,2900.0
+2007-01-01,Sri Lanka,190.0
+2007-01-01,Mexico,29.0
+2007-01-01,Malaysia,5.5
+2007-01-01,Norway,41.5
+2007-01-01,New Zealand,4.6
+2007-01-01,Pakistan,140.0
+2007-01-01,Peru,9.5
+2007-01-01,Philippines,85.0
+2007-01-01,Poland,6.9
+2007-01-01,Russia,49.0
+2007-01-01,Saudi Arabia,9.0
+2007-01-01,Singapore,3.6
+2007-01-01,Sweden,32.0
+2007-01-01,Thailand,62.0
+2007-01-01,Turkey,4.55
+2007-01-01,Taiwan,75.0
+2007-01-01,Ukraine,9.0
+2007-01-01,Uruguay,55.0
+2007-01-01,United States,3.22
+2007-01-01,South Africa,15.5
+2007-06-01,UAE,10.0
+2007-06-01,Argentina,8.25
+2007-06-01,Australia,3.45
+2007-06-01,Brazil,6.9
+2007-06-01,Canada,3.88
+2007-06-01,Switzerland,6.3
+2007-06-01,Chile,1565.0
+2007-06-01,China,11.0
+2007-06-01,Colombia,6900.0
+2007-06-01,Costa Rica,1130.0
+2007-06-01,Czech Republic,52.9
+2007-06-01,Denmark,27.75
+2007-06-01,Egypt,9.54
+2007-06-01,Euro area,3.057482443
+2007-06-01,Britain,1.99
+2007-06-01,Hong Kong,12.0
+2007-06-01,Hungary,600.0
+2007-06-01,Indonesia,15900.0
+2007-06-01,Japan,280.0
+2007-06-01,South Korea,2900.0
+2007-06-01,Sri Lanka,210.0
+2007-06-01,Mexico,29.0
+2007-06-01,Malaysia,5.5
+2007-06-01,Norway,40.0
+2007-06-01,New Zealand,4.6
+2007-06-01,Pakistan,140.0
+2007-06-01,Peru,9.5
+2007-06-01,Philippines,85.0
+2007-06-01,Poland,6.9
+2007-06-01,Russia,52.0
+2007-06-01,Saudi Arabia,9.0
+2007-06-01,Singapore,3.95
+2007-06-01,Sweden,33.0
+2007-06-01,Thailand,62.0
+2007-06-01,Turkey,4.75
+2007-06-01,Taiwan,75.0
+2007-06-01,Ukraine,9.25
+2007-06-01,Uruguay,62.0
+2007-06-01,United States,3.41
+2007-06-01,South Africa,15.5
+2008-06-01,UAE,10.0
+2008-06-01,Argentina,11.0
+2008-06-01,Australia,3.45
+2008-06-01,Brazil,7.5
+2008-06-01,Canada,4.09
+2008-06-01,Switzerland,6.5
+2008-06-01,Chile,1550.0
+2008-06-01,China,12.5
+2008-06-01,Colombia,7000.0
+2008-06-01,Costa Rica,1800.0
+2008-06-01,Czech Republic,66.08
+2008-06-01,Denmark,28.0
+2008-06-01,Egypt,13.0
+2008-06-01,Euro area,3.36856
+2008-06-01,Britain,2.29
+2008-06-01,Hong Kong,13.3
+2008-06-01,Hungary,670.0
+2008-06-01,Indonesia,18700.0
+2008-06-01,Japan,280.0
+2008-06-01,South Korea,3200.0
+2008-06-01,Sri Lanka,210.0
+2008-06-01,Mexico,32.0
+2008-06-01,Malaysia,5.5
+2008-06-01,Norway,40.0
+2008-06-01,New Zealand,4.9
+2008-06-01,Pakistan,140.0
+2008-06-01,Peru,9.5
+2008-06-01,Philippines,87.0
+2008-06-01,Poland,7.0
+2008-06-01,Russia,59.0
+2008-06-01,Saudi Arabia,10.0
+2008-06-01,Singapore,3.95
+2008-06-01,Sweden,38.0
+2008-06-01,Thailand,62.0
+2008-06-01,Turkey,5.15
+2008-06-01,Taiwan,75.0
+2008-06-01,Ukraine,11.0
+2008-06-01,Uruguay,61.0
+2008-06-01,United States,3.57
+2008-06-01,South Africa,16.95
+2009-07-01,UAE,10.0
+2009-07-01,Argentina,11.5
+2009-07-01,Australia,4.34
+2009-07-01,Brazil,8.03
+2009-07-01,Canada,3.89
+2009-07-01,Switzerland,6.5
+2009-07-01,Chile,1750.0
+2009-07-01,China,12.5
+2009-07-01,Colombia,7000.0
+2009-07-01,Costa Rica,2000.0
+2009-07-01,Czech Republic,67.92
+2009-07-01,Denmark,29.5
+2009-07-01,Egypt,13.0
+2009-07-01,Euro area,3.31
+2009-07-01,Britain,2.29
+2009-07-01,Hong Kong,13.3
+2009-07-01,Hungary,720.0
+2009-07-01,Indonesia,20900.0
+2009-07-01,Israel,15.0
+2009-07-01,Japan,320.0
+2009-07-01,South Korea,3400.0
+2009-07-01,Sri Lanka,210.0
+2009-07-01,Mexico,33.0
+2009-07-01,Malaysia,6.77
+2009-07-01,Norway,40.0
+2009-07-01,New Zealand,4.9
+2009-07-01,Pakistan,190.0
+2009-07-01,Peru,8.056000000000001
+2009-07-01,Philippines,99.39
+2009-07-01,Poland,7.6
+2009-07-01,Russia,67.0
+2009-07-01,Saudi Arabia,11.0
+2009-07-01,Singapore,4.22
+2009-07-01,Sweden,39.0
+2009-07-01,Thailand,64.49
+2009-07-01,Turkey,5.65
+2009-07-01,Taiwan,75.0
+2009-07-01,Ukraine,14.0
+2009-07-01,Uruguay,61.0
+2009-07-01,United States,3.57
+2009-07-01,South Africa,17.95
+2010-01-01,UAE,11.0
+2010-01-01,Argentina,7.0
+2010-01-01,Australia,4.35
+2010-01-01,Brazil,8.2
+2010-01-01,Canada,4.12
+2010-01-01,Switzerland,6.5
+2010-01-01,Chile,1600.0
+2010-01-01,China,12.5
+2010-01-01,Colombia,8200.0
+2010-01-01,Costa Rica,2050.0
+2010-01-01,Czech Republic,67.64
+2010-01-01,Denmark,30.94
+2010-01-01,Egypt,13.0
+2010-01-01,Euro area,3.36
+2010-01-01,Britain,2.29
+2010-01-01,Hong Kong,14.8
+2010-01-01,Hungary,720.0
+2010-01-01,Indonesia,20900.0
+2010-01-01,Israel,14.9
+2010-01-01,Japan,320.0
+2010-01-01,South Korea,3400.0
+2010-01-01,Sri Lanka,210.0
+2010-01-01,Mexico,32.0
+2010-01-01,Malaysia,7.05
+2010-01-01,Norway,40.0
+2010-01-01,New Zealand,4.9
+2010-01-01,Pakistan,200.0
+2010-01-01,Peru,8.056000000000001
+2010-01-01,Philippines,101.52
+2010-01-01,Poland,8.1
+2010-01-01,Russia,70.0
+2010-01-01,Saudi Arabia,10.0
+2010-01-01,Singapore,4.45
+2010-01-01,Sweden,39.0
+2010-01-01,Thailand,70.0
+2010-01-01,Turkey,5.65
+2010-01-01,Taiwan,75.0
+2010-01-01,Ukraine,14.0
+2010-01-01,Uruguay,77.0
+2010-01-01,United States,3.58
+2010-01-01,South Africa,17.95
+2010-07-01,UAE,11.0
+2010-07-01,Argentina,14.0
+2010-07-01,Australia,4.35
+2010-07-01,Brazil,8.71
+2010-07-01,Canada,4.17
+2010-07-01,Switzerland,6.5
+2010-07-01,Chile,1750.0
+2010-07-01,China,13.2
+2010-07-01,Colombia,8200.0
+2010-07-01,Costa Rica,2000.0
+2010-07-01,Czech Republic,67.64
+2010-07-01,Denmark,28.5
+2010-07-01,Egypt,13.0
+2010-07-01,Euro area,3.3800310710000003
+2010-07-01,Britain,2.29
+2010-07-01,Hong Kong,14.8
+2010-07-01,Hungary,740.0
+2010-07-01,Indonesia,22780.0
+2010-07-01,Israel,14.9
+2010-07-01,Japan,320.0
+2010-07-01,South Korea,3400.0
+2010-07-01,Sri Lanka,210.0
+2010-07-01,Mexico,32.0
+2010-07-01,Malaysia,7.05
+2010-07-01,Norway,45.0
+2010-07-01,New Zealand,5.0
+2010-07-01,Pakistan,210.0
+2010-07-01,Peru,10.0
+2010-07-01,Philippines,102.0
+2010-07-01,Poland,8.3
+2010-07-01,Russia,71.0
+2010-07-01,Saudi Arabia,10.0
+2010-07-01,Singapore,4.23
+2010-07-01,Sweden,48.4
+2010-07-01,Thailand,70.0
+2010-07-01,Turkey,5.95
+2010-07-01,Taiwan,75.0
+2010-07-01,Ukraine,14.5
+2010-07-01,Uruguay,79.0
+2010-07-01,United States,3.733333333
+2010-07-01,South Africa,18.45
+2011-07-01,UAE,12.0
+2011-07-01,Argentina,20.0
+2011-07-01,Australia,4.56
+2011-07-01,Brazil,9.5
+2011-07-01,Canada,4.73
+2011-07-01,Switzerland,6.5
+2011-07-01,Chile,1850.0
+2011-07-01,China,14.65
+2011-07-01,Colombia,8400.0
+2011-07-01,Costa Rica,2050.0
+2011-07-01,Czech Republic,69.32
+2011-07-01,Denmark,28.5
+2011-07-01,Egypt,14.09
+2011-07-01,Euro area,3.437660401
+2011-07-01,Britain,2.39
+2011-07-01,Hong Kong,15.1
+2011-07-01,Hungary,760.0
+2011-07-01,Indonesia,22534.0
+2011-07-01,India,84.0
+2011-07-01,Israel,15.9
+2011-07-01,Japan,320.0
+2011-07-01,South Korea,3700.0
+2011-07-01,Sri Lanka,280.0
+2011-07-01,Mexico,32.0
+2011-07-01,Malaysia,7.2
+2011-07-01,Norway,45.0
+2011-07-01,New Zealand,5.1
+2011-07-01,Pakistan,205.13
+2011-07-01,Peru,10.0
+2011-07-01,Philippines,118.0
+2011-07-01,Poland,8.63
+2011-07-01,Russia,75.0
+2011-07-01,Saudi Arabia,10.0
+2011-07-01,Singapore,4.41
+2011-07-01,Sweden,48.4
+2011-07-01,Thailand,70.0
+2011-07-01,Turkey,6.5
+2011-07-01,Taiwan,75.0
+2011-07-01,Ukraine,16.5
+2011-07-01,Uruguay,90.0
+2011-07-01,United States,4.065
+2011-07-01,South Africa,19.45
+2012-01-01,UAE,12.0
+2012-01-01,Argentina,20.0
+2012-01-01,Australia,4.8
+2012-01-01,Brazil,10.25
+2012-01-01,Canada,4.73
+2012-01-01,Switzerland,6.5
+2012-01-01,Chile,2050.0
+2012-01-01,China,15.4
+2012-01-01,Colombia,8400.0
+2012-01-01,Costa Rica,2050.0
+2012-01-01,Czech Republic,70.22
+2012-01-01,Denmark,31.5
+2012-01-01,Egypt,15.5
+2012-01-01,Euro area,3.49245637
+2012-01-01,Britain,2.49
+2012-01-01,Hong Kong,16.5
+2012-01-01,Hungary,645.0
+2012-01-01,Indonesia,22534.0
+2012-01-01,India,84.0
+2012-01-01,Israel,15.9
+2012-01-01,Japan,320.0
+2012-01-01,South Korea,3700.0
+2012-01-01,Sri Lanka,290.0
+2012-01-01,Mexico,37.0
+2012-01-01,Malaysia,7.35
+2012-01-01,Norway,41.0
+2012-01-01,New Zealand,5.1
+2012-01-01,Pakistan,260.0
+2012-01-01,Peru,10.0
+2012-01-01,Philippines,118.0
+2012-01-01,Poland,9.1
+2012-01-01,Russia,81.0
+2012-01-01,Saudi Arabia,10.0
+2012-01-01,Singapore,4.85
+2012-01-01,Sweden,41.0
+2012-01-01,Thailand,78.0
+2012-01-01,Turkey,6.6
+2012-01-01,Taiwan,75.0
+2012-01-01,Ukraine,17.0
+2012-01-01,Uruguay,90.0
+2012-01-01,United States,4.19722
+2012-01-01,South Africa,19.95
+2012-07-01,UAE,12.0
+2012-07-01,Argentina,19.0
+2012-07-01,Australia,4.56
+2012-07-01,Brazil,10.08
+2012-07-01,Canada,5.12
+2012-07-01,Switzerland,6.5
+2012-07-01,Chile,2050.0
+2012-07-01,China,15.65
+2012-07-01,Colombia,8600.0
+2012-07-01,Czech Republic,70.33
+2012-07-01,Denmark,28.5
+2012-07-01,Egypt,16.0
+2012-07-01,Euro area,3.5834822410000005
+2012-07-01,Britain,2.69
+2012-07-01,Hong Kong,16.5
+2012-07-01,Hungary,830.0
+2012-07-01,Indonesia,24200.0
+2012-07-01,India,89.0
+2012-07-01,Israel,11.9
+2012-07-01,Japan,320.0
+2012-07-01,South Korea,3700.0
+2012-07-01,Sri Lanka,290.0
+2012-07-01,Mexico,37.0
+2012-07-01,Malaysia,7.4
+2012-07-01,Norway,43.0
+2012-07-01,New Zealand,5.1
+2012-07-01,Pakistan,285.0
+2012-07-01,Philippines,118.0
+2012-07-01,Poland,9.1
+2012-07-01,Russia,75.0
+2012-07-01,Saudi Arabia,10.0
+2012-07-01,Singapore,4.4
+2012-07-01,Sweden,39.97301987
+2012-07-01,Thailand,82.0
+2012-07-01,Turkey,8.25
+2012-07-01,Taiwan,75.0
+2012-07-01,Ukraine,15.0
+2012-07-01,Uruguay,99.0
+2012-07-01,United States,4.3275
+2012-07-01,South Africa,19.95
+2013-01-01,UAE,12.0
+2013-01-01,Argentina,19.0
+2013-01-01,Australia,4.7
+2013-01-01,Brazil,11.25
+2013-01-01,Canada,5.41
+2013-01-01,Switzerland,6.5
+2013-01-01,Chile,2050.0
+2013-01-01,China,16.0
+2013-01-01,Colombia,8600.0
+2013-01-01,Costa Rica,2200.0
+2013-01-01,Czech Republic,70.33
+2013-01-01,Denmark,28.5
+2013-01-01,Egypt,16.0
+2013-01-01,Euro area,3.5948495719999998
+2013-01-01,Britain,2.69
+2013-01-01,Hong Kong,17.0
+2013-01-01,Hungary,830.0
+2013-01-01,Indonesia,27939.0
+2013-01-01,India,89.0
+2013-01-01,Israel,14.9
+2013-01-01,Japan,320.0
+2013-01-01,South Korea,3700.0
+2013-01-01,Sri Lanka,350.0
+2013-01-01,Mexico,37.0
+2013-01-01,Malaysia,7.95
+2013-01-01,Norway,43.0
+2013-01-01,New Zealand,5.2
+2013-01-01,Pakistan,290.0
+2013-01-01,Peru,10.0
+2013-01-01,Philippines,118.0
+2013-01-01,Poland,9.1
+2013-01-01,Russia,72.88
+2013-01-01,Saudi Arabia,11.0
+2013-01-01,Singapore,4.5
+2013-01-01,Sweden,40.55930138
+2013-01-01,Thailand,87.0
+2013-01-01,Turkey,8.45
+2013-01-01,Taiwan,75.0
+2013-01-01,Ukraine,19.0
+2013-01-01,Uruguay,105.0
+2013-01-01,United States,4.367395833
+2013-01-01,South Africa,20.9
+2013-07-01,UAE,12.0
+2013-07-01,Argentina,21.0
+2013-07-01,Australia,5.035
+2013-07-01,Brazil,12.0
+2013-07-01,Canada,5.53
+2013-07-01,Switzerland,6.5
+2013-07-01,Chile,2000.0
+2013-07-01,China,16.0
+2013-07-01,Colombia,8600.0
+2013-07-01,Costa Rica,2150.0
+2013-07-01,Czech Republic,70.45
+2013-07-01,Denmark,28.5
+2013-07-01,Egypt,16.75
+2013-07-01,Euro area,3.6238704889999998
+2013-07-01,Britain,2.69
+2013-07-01,Hong Kong,17.0
+2013-07-01,Hungary,860.0
+2013-07-01,Indonesia,27939.0
+2013-07-01,India,90.0
+2013-07-01,Israel,17.5
+2013-07-01,Japan,320.0
+2013-07-01,South Korea,3900.0
+2013-07-01,Sri Lanka,370.0
+2013-07-01,Mexico,37.0
+2013-07-01,Malaysia,7.3
+2013-07-01,Norway,46.0
+2013-07-01,New Zealand,5.5
+2013-07-01,Pakistan,300.0
+2013-07-01,Peru,10.0
+2013-07-01,Philippines,115.21
+2013-07-01,Poland,9.2
+2013-07-01,Russia,87.0
+2013-07-01,Saudi Arabia,10.0
+2013-07-01,Singapore,4.7
+2013-07-01,Sweden,41.61
+2013-07-01,Thailand,89.0
+2013-07-01,Turkey,8.5
+2013-07-01,Taiwan,79.0
+2013-07-01,Ukraine,19.0
+2013-07-01,Uruguay,105.0
+2013-07-01,United States,4.556666667
+2013-07-01,South Africa,22.5
+2014-01-01,UAE,12.0
+2014-01-01,Argentina,21.0
+2014-01-01,Australia,5.05
+2014-01-01,Brazil,12.4
+2014-01-01,Canada,5.54
+2014-01-01,Switzerland,6.5
+2014-01-01,Chile,2000.0
+2014-01-01,China,16.6
+2014-01-01,Colombia,8600.0
+2014-01-01,Costa Rica,2150.0
+2014-01-01,Czech Republic,70.45
+2014-01-01,Denmark,28.5
+2014-01-01,Egypt,16.93
+2014-01-01,Euro area,3.657962724
+2014-01-01,Britain,2.79
+2014-01-01,Hong Kong,18.0
+2014-01-01,Hungary,860.0
+2014-01-01,Indonesia,27939.0
+2014-01-01,India,95.0
+2014-01-01,Israel,17.5
+2014-01-01,Japan,310.0
+2014-01-01,South Korea,3700.0
+2014-01-01,Sri Lanka,350.0
+2014-01-01,Mexico,37.0
+2014-01-01,Malaysia,7.4
+2014-01-01,Norway,48.0
+2014-01-01,New Zealand,5.5
+2014-01-01,Pakistan,320.0
+2014-01-01,Peru,10.0
+2014-01-01,Philippines,135.0
+2014-01-01,Poland,9.2
+2014-01-01,Russia,89.0
+2014-01-01,Saudi Arabia,11.0
+2014-01-01,Singapore,4.6
+2014-01-01,Sweden,40.7
+2014-01-01,Thailand,96.0
+2014-01-01,Turkey,8.5
+2014-01-01,Taiwan,79.0
+2014-01-01,Ukraine,19.0
+2014-01-01,Uruguay,105.0
+2014-01-01,United States,4.624166667
+2014-01-01,South Africa,23.5
+2014-07-01,UAE,13.0
+2014-07-01,Argentina,21.0
+2014-07-01,Australia,5.1
+2014-07-01,Brazil,13.0
+2014-07-01,Canada,5.64
+2014-07-01,Switzerland,6.16
+2014-07-01,Chile,2100.0
+2014-07-01,China,16.9
+2014-07-01,Colombia,8600.0
+2014-07-01,Costa Rica,2150.0
+2014-07-01,Czech Republic,70.45
+2014-07-01,Denmark,28.5
+2014-07-01,Egypt,16.93
+2014-07-01,Euro area,3.67923829
+2014-07-01,Britain,2.89
+2014-07-01,Hong Kong,18.8
+2014-07-01,Hungary,860.0
+2014-07-01,Indonesia,27939.0
+2014-07-01,India,105.0
+2014-07-01,Israel,17.5
+2014-07-01,Japan,370.0
+2014-07-01,South Korea,4100.0
+2014-07-01,Sri Lanka,350.0
+2014-07-01,Mexico,42.0
+2014-07-01,Malaysia,7.63
+2014-07-01,Norway,48.0
+2014-07-01,New Zealand,5.7
+2014-07-01,Pakistan,300.0
+2014-07-01,Peru,10.0
+2014-07-01,Philippines,160.0
+2014-07-01,Poland,9.2
+2014-07-01,Russia,89.0
+2014-07-01,Saudi Arabia,11.0
+2014-07-01,Singapore,4.7
+2014-07-01,Sweden,40.7
+2014-07-01,Thailand,99.0
+2014-07-01,Turkey,9.25
+2014-07-01,Taiwan,79.0
+2014-07-01,Ukraine,19.0
+2014-07-01,Uruguay,113.0
+2014-07-01,United States,4.795
+2014-07-01,Vietnam,60000.0
+2014-07-01,South Africa,24.5
+2015-01-01,UAE,13.0
+2015-01-01,Argentina,28.0
+2015-01-01,Australia,5.3
+2015-01-01,Brazil,13.5
+2015-01-01,Canada,5.7
+2015-01-01,Switzerland,6.5
+2015-01-01,Chile,2100.0
+2015-01-01,China,17.2
+2015-01-01,Colombia,7900.0
+2015-01-01,Costa Rica,2150.0
+2015-01-01,Czech Republic,70.45
+2015-01-01,Denmark,34.5
+2015-01-01,Egypt,16.93
+2015-01-01,Euro area,3.68
+2015-01-01,Britain,2.89
+2015-01-01,Hong Kong,18.8
+2015-01-01,Hungary,860.0
+2015-01-01,Indonesia,27939.0
+2015-01-01,India,116.25
+2015-01-01,Israel,17.5
+2015-01-01,Japan,370.0
+2015-01-01,South Korea,4100.0
+2015-01-01,Sri Lanka,350.0
+2015-01-01,Mexico,49.0
+2015-01-01,Malaysia,7.63
+2015-01-01,Norway,48.0
+2015-01-01,New Zealand,5.9
+2015-01-01,Pakistan,300.0
+2015-01-01,Peru,10.0
+2015-01-01,Philippines,163.0
+2015-01-01,Poland,9.2
+2015-01-01,Russia,89.0
+2015-01-01,Saudi Arabia,11.0
+2015-01-01,Singapore,4.7
+2015-01-01,Sweden,40.7
+2015-01-01,Thailand,99.0
+2015-01-01,Turkey,9.25
+2015-01-01,Taiwan,79.0
+2015-01-01,Ukraine,19.0
+2015-01-01,Uruguay,113.0
+2015-01-01,United States,4.79
+2015-01-01,Vietnam,60000.0
+2015-01-01,South Africa,25.5
+2015-07-01,UAE,13.0
+2015-07-01,Argentina,28.0
+2015-07-01,Australia,5.3
+2015-07-01,Brazil,13.5
+2015-07-01,Canada,5.85
+2015-07-01,Switzerland,6.5
+2015-07-01,Chile,2100.0
+2015-07-01,China,17.0
+2015-07-01,Colombia,7900.0
+2015-07-01,Costa Rica,2150.0
+2015-07-01,Czech Republic,70.0
+2015-07-01,Denmark,34.59
+2015-07-01,Egypt,16.93
+2015-07-01,Euro area,3.7
+2015-07-01,Britain,2.89
+2015-07-01,Hong Kong,19.2
+2015-07-01,Hungary,900.0
+2015-07-01,Indonesia,30500.0
+2015-07-01,India,116.25
+2015-07-01,Israel,17.5
+2015-07-01,Japan,370.0
+2015-07-01,South Korea,4300.0
+2015-07-01,Sri Lanka,350.0
+2015-07-01,Mexico,49.0
+2015-07-01,Malaysia,7.65
+2015-07-01,Norway,46.0
+2015-07-01,New Zealand,5.9
+2015-07-01,Pakistan,350.0
+2015-07-01,Peru,10.0
+2015-07-01,Philippines,163.0
+2015-07-01,Poland,9.6
+2015-07-01,Russia,107.0
+2015-07-01,Saudi Arabia,12.0
+2015-07-01,Singapore,4.7
+2015-07-01,Sweden,43.7
+2015-07-01,Thailand,108.0
+2015-07-01,Turkey,10.25
+2015-07-01,Taiwan,79.0
+2015-07-01,Ukraine,34.0
+2015-07-01,Uruguay,113.0
+2015-07-01,United States,4.79
+2015-07-01,Vietnam,60000.0
+2015-07-01,South Africa,26.0
+2016-01-01,UAE,13.0
+2016-01-01,Argentina,33.0
+2016-01-01,Australia,5.3
+2016-01-01,Brazil,13.5
+2016-01-01,Canada,5.84
+2016-01-01,Switzerland,6.5
+2016-01-01,Chile,2100.0
+2016-01-01,China,17.6
+2016-01-01,Colombia,7900.0
+2016-01-01,Costa Rica,2150.0
+2016-01-01,Czech Republic,75.0
+2016-01-01,Denmark,30.0
+2016-01-01,Egypt,16.93
+2016-01-01,Euro area,3.72
+2016-01-01,Britain,2.89
+2016-01-01,Hong Kong,19.2
+2016-01-01,Hungary,900.0
+2016-01-01,Indonesia,30500.0
+2016-01-01,India,127.0
+2016-01-01,Israel,16.9
+2016-01-01,Japan,370.0
+2016-01-01,South Korea,4300.0
+2016-01-01,Sri Lanka,350.0
+2016-01-01,Mexico,49.0
+2016-01-01,Malaysia,8.0
+2016-01-01,Norway,46.8
+2016-01-01,New Zealand,5.9
+2016-01-01,Pakistan,300.0
+2016-01-01,Peru,10.0
+2016-01-01,Philippines,131.0
+2016-01-01,Poland,9.6
+2016-01-01,Russia,114.0
+2016-01-01,Saudi Arabia,12.0
+2016-01-01,Singapore,4.7
+2016-01-01,Sweden,45.0
+2016-01-01,Thailand,112.0
+2016-01-01,Turkey,10.25
+2016-01-01,Taiwan,69.0
+2016-01-01,Ukraine,36.0
+2016-01-01,Uruguay,113.0
+2016-01-01,United States,4.93
+2016-01-01,Vietnam,60000.0
+2016-01-01,South Africa,28.0
+2016-07-01,UAE,13.0
+2016-07-01,Argentina,50.0
+2016-07-01,Australia,5.75
+2016-07-01,Brazil,15.5
+2016-07-01,Canada,6.0
+2016-07-01,Switzerland,6.5
+2016-07-01,Chile,2300.0
+2016-07-01,China,18.6
+2016-07-01,Colombia,8900.0
+2016-07-01,Costa Rica,2250.0
+2016-07-01,Czech Republic,75.0
+2016-07-01,Denmark,30.0
+2016-07-01,Egypt,23.0
+2016-07-01,Euro area,3.82
+2016-07-01,Britain,2.99
+2016-07-01,Hong Kong,19.2
+2016-07-01,Hungary,900.0
+2016-07-01,Indonesia,31000.0
+2016-07-01,India,162.0
+2016-07-01,Israel,16.9
+2016-07-01,Japan,370.0
+2016-07-01,South Korea,4400.0
+2016-07-01,Sri Lanka,530.0
+2016-07-01,Mexico,44.0
+2016-07-01,Malaysia,8.0
+2016-07-01,Norway,46.8
+2016-07-01,New Zealand,6.0
+2016-07-01,Pakistan,375.0
+2016-07-01,Peru,10.0
+2016-07-01,Philippines,133.0
+2016-07-01,Poland,9.6
+2016-07-01,Russia,130.0
+2016-07-01,Saudi Arabia,12.0
+2016-07-01,Singapore,5.45
+2016-07-01,Sweden,44.94
+2016-07-01,Thailand,119.0
+2016-07-01,Turkey,10.75
+2016-07-01,Taiwan,69.0
+2016-07-01,Ukraine,39.0
+2016-07-01,Uruguay,123.0
+2016-07-01,United States,5.04
+2016-07-01,Vietnam,60000.0
+2016-07-01,South Africa,30.0
+2017-01-01,UAE,13.0
+2017-01-01,Argentina,55.0
+2017-01-01,Australia,5.8
+2017-01-01,Brazil,16.5
+2017-01-01,Canada,5.98
+2017-01-01,Switzerland,6.5
+2017-01-01,Chile,2450.0
+2017-01-01,China,19.6
+2017-01-01,Colombia,9900.0
+2017-01-01,Costa Rica,2250.0
+2017-01-01,Czech Republic,75.0
+2017-01-01,Denmark,30.0
+2017-01-01,Egypt,27.49
+2017-01-01,Euro area,3.88
+2017-01-01,Britain,3.09
+2017-01-01,Hong Kong,19.2
+2017-01-01,Hungary,900.0
+2017-01-01,Indonesia,31000.0
+2017-01-01,India,170.0
+2017-01-01,Israel,16.9
+2017-01-01,Japan,380.0
+2017-01-01,South Korea,4400.0
+2017-01-01,Sri Lanka,550.0
+2017-01-01,Mexico,49.0
+2017-01-01,Malaysia,8.0
+2017-01-01,Norway,49.0
+2017-01-01,New Zealand,6.0
+2017-01-01,Pakistan,375.0
+2017-01-01,Peru,11.0
+2017-01-01,Philippines,133.0
+2017-01-01,Poland,9.6
+2017-01-01,Russia,130.0
+2017-01-01,Saudi Arabia,12.0
+2017-01-01,Singapore,5.6
+2017-01-01,Sweden,48.0
+2017-01-01,Thailand,119.0
+2017-01-01,Turkey,10.75
+2017-01-01,Taiwan,69.0
+2017-01-01,Ukraine,42.0
+2017-01-01,Uruguay,125.0
+2017-01-01,United States,5.06
+2017-01-01,Vietnam,60000.0
+2017-01-01,South Africa,26.32
+2017-07-01,UAE,14.0
+2017-07-01,Argentina,70.0
+2017-07-01,Australia,5.9
+2017-07-01,Brazil,16.5
+2017-07-01,Canada,5.97
+2017-07-01,Switzerland,6.5
+2017-07-01,Chile,2550.0
+2017-07-01,China,19.8
+2017-07-01,Colombia,9900.0
+2017-07-01,Costa Rica,2290.0
+2017-07-01,Czech Republic,75.0
+2017-07-01,Denmark,30.0
+2017-07-01,Egypt,31.37
+2017-07-01,Euro area,3.91
+2017-07-01,Britain,3.19
+2017-07-01,Hong Kong,19.2
+2017-07-01,Hungary,862.0
+2017-07-01,Indonesia,32126.0
+2017-07-01,India,178.0
+2017-07-01,Israel,16.9
+2017-07-01,Japan,380.0
+2017-07-01,South Korea,4400.0
+2017-07-01,Sri Lanka,580.0
+2017-07-01,Mexico,49.0
+2017-07-01,Malaysia,8.6
+2017-07-01,Norway,49.0
+2017-07-01,New Zealand,6.1
+2017-07-01,Pakistan,375.0
+2017-07-01,Peru,10.5
+2017-07-01,Philippines,134.0
+2017-07-01,Poland,10.1
+2017-07-01,Russia,137.0
+2017-07-01,Saudi Arabia,12.0
+2017-07-01,Singapore,5.6
+2017-07-01,Sweden,48.97
+2017-07-01,Thailand,119.0
+2017-07-01,Turkey,10.75
+2017-07-01,Taiwan,69.0
+2017-07-01,Ukraine,44.0
+2017-07-01,Uruguay,130.0
+2017-07-01,United States,5.3
+2017-07-01,Vietnam,60000.0
+2017-07-01,South Africa,30.0
+2018-01-01,UAE,14.0
+2018-01-01,Argentina,75.0
+2018-01-01,Australia,5.9
+2018-01-01,Brazil,16.5
+2018-01-01,Canada,6.55
+2018-01-01,Switzerland,6.5
+2018-01-01,Chile,2600.0
+2018-01-01,China,20.4
+2018-01-01,Colombia,10900.0
+2018-01-01,Costa Rica,2290.0
+2018-01-01,Czech Republic,79.0
+2018-01-01,Denmark,30.0
+2018-01-01,Egypt,34.21
+2018-01-01,Euro area,3.95
+2018-01-01,Britain,3.19
+2018-01-01,Hong Kong,20.5
+2018-01-01,Hungary,864.0
+2018-01-01,Indonesia,35750.0
+2018-01-01,India,180.0
+2018-01-01,Israel,16.5
+2018-01-01,Japan,380.0
+2018-01-01,South Korea,4400.0
+2018-01-01,Sri Lanka,580.0
+2018-01-01,Mexico,48.0
+2018-01-01,Malaysia,9.0
+2018-01-01,Norway,49.0
+2018-01-01,New Zealand,6.2
+2018-01-01,Pakistan,375.0
+2018-01-01,Peru,10.5
+2018-01-01,Philippines,134.0
+2018-01-01,Poland,10.1
+2018-01-01,Russia,130.0
+2018-01-01,Saudi Arabia,12.0
+2018-01-01,Singapore,5.8
+2018-01-01,Sweden,49.1
+2018-01-01,Thailand,119.0
+2018-01-01,Turkey,10.75
+2018-01-01,Taiwan,69.0
+2018-01-01,Ukraine,47.0
+2018-01-01,Uruguay,140.0
+2018-01-01,United States,5.28
+2018-01-01,Vietnam,65000.0
+2018-01-01,South Africa,30.0
+2018-07-01,United Arab Emirates,14.0
+2018-07-01,Argentina,75.0
+2018-07-01,Australia,6.05
+2018-07-01,Azerbaijan,3.95
+2018-07-01,Bahrain,1.2
+2018-07-01,Brazil,16.9
+2018-07-01,Canada,6.65
+2018-07-01,Switzerland,6.5
+2018-07-01,Chile,2640.0
+2018-07-01,China,20.5
+2018-07-01,Colombia,11900.0
+2018-07-01,Costa Rica,2290.0
+2018-07-01,Czech Republic,75.0
+2018-07-01,Denmark,30.0
+2018-07-01,Egypt,31.37
+2018-07-01,Euro area,4.04
+2018-07-01,Britain,3.19
+2018-07-01,Guatemala,25.0
+2018-07-01,Hong Kong,20.0
+2018-07-01,Honduras,85.0
+2018-07-01,Croatia,21.0
+2018-07-01,Hungary,850.0
+2018-07-01,Indonesia,31500.0
+2018-07-01,India,173.0
+2018-07-01,Israel,17.0
+2018-07-01,Jordan,1.95
+2018-07-01,Japan,390.0
+2018-07-01,South Korea,4500.0
+2018-07-01,Kuwait,1.05
+2018-07-01,Lebanon,6500.0
+2018-07-01,Sri Lanka,580.0
+2018-07-01,Moldova,43.0
+2018-07-01,Mexico,49.0
+2018-07-01,Malaysia,8.45
+2018-07-01,Nicaragua,103.0
+2018-07-01,Norway,42.0
+2018-07-01,New Zealand,6.2
+2018-07-01,Oman,1.05
+2018-07-01,Pakistan,375.0
+2018-07-01,Peru,10.5
+2018-07-01,Philippines,140.0
+2018-07-01,Poland,10.1
+2018-07-01,Qatar,12.0
+2018-07-01,Romania,9.2
+2018-07-01,Russia,130.0
+2018-07-01,Saudi Arabia,12.0
+2018-07-01,Singapore,5.8
+2018-07-01,Sweden,51.0
+2018-07-01,Thailand,119.0
+2018-07-01,Turkey,10.75
+2018-07-01,Taiwan,69.0
+2018-07-01,Ukraine,50.0
+2018-07-01,Uruguay,140.0
+2018-07-01,United States,5.51
+2018-07-01,Vietnam,65000.0
+2018-07-01,South Africa,31.0
+2019-01-01,United Arab Emirates,14.0
+2019-01-01,Argentina,75.0
+2019-01-01,Australia,6.1
+2019-01-01,Azerbaijan,3.95
+2019-01-01,Bahrain,1.2
+2019-01-01,Brazil,16.9
+2019-01-01,Canada,6.77
+2019-01-01,Switzerland,6.5
+2019-01-01,Chile,2640.0
+2019-01-01,China,20.9
+2019-01-01,Colombia,11900.0
+2019-01-01,Costa Rica,2290.0
+2019-01-01,Czech Republic,85.0
+2019-01-01,Denmark,30.0
+2019-01-01,Egypt,40.0
+2019-01-01,Euro area,4.05
+2019-01-01,Britain,3.19
+2019-01-01,Guatemala,25.0
+2019-01-01,Hong Kong,20.0
+2019-01-01,Honduras,85.0
+2019-01-01,Croatia,21.0
+2019-01-01,Hungary,850.0
+2019-01-01,Indonesia,33000.0
+2019-01-01,India,178.0
+2019-01-01,Israel,17.0
+2019-01-01,Jordan,1.95
+2019-01-01,Japan,390.0
+2019-01-01,South Korea,4500.0
+2019-01-01,Kuwait,1.05
+2019-01-01,Lebanon,6500.0
+2019-01-01,Sri Lanka,580.0
+2019-01-01,Moldova,40.0
+2019-01-01,Mexico,49.0
+2019-01-01,Malaysia,9.05
+2019-01-01,Nicaragua,103.0
+2019-01-01,Norway,50.0
+2019-01-01,New Zealand,6.2
+2019-01-01,Oman,1.05
+2019-01-01,Pakistan,460.0
+2019-01-01,Peru,10.5
+2019-01-01,Philippines,140.0
+2019-01-01,Poland,10.5
+2019-01-01,Qatar,12.0
+2019-01-01,Romania,9.3
+2019-01-01,Russia,110.17
+2019-01-01,Saudi Arabia,12.0
+2019-01-01,Singapore,5.8
+2019-01-01,Sweden,52.0
+2019-01-01,Thailand,119.0
+2019-01-01,Turkey,10.75
+2019-01-01,Taiwan,69.0
+2019-01-01,Ukraine,54.0
+2019-01-01,Uruguay,140.0
+2019-01-01,United States,5.58
+2019-01-01,Vietnam,65000.0
+2019-01-01,South Africa,31.0
+2019-07-09,United Arab Emirates,14.75
+2019-07-09,Argentina,120.0
+2019-07-09,Australia,6.15
+2019-07-09,Azerbaijan,3.95
+2019-07-09,Bahrain,1.4
+2019-07-09,Brazil,17.5
+2019-07-09,Canada,6.77
+2019-07-09,Switzerland,6.5
+2019-07-09,Chile,2640.0
+2019-07-09,China,21.0
+2019-07-09,Colombia,11900.0
+2019-07-09,Costa Rica,2290.0
+2019-07-09,Czech Republic,85.0
+2019-07-09,Denmark,30.0
+2019-07-09,Egypt,42.0
+2019-07-09,Euro area,4.08
+2019-07-09,Britain,3.29
+2019-07-09,Guatemala,25.0
+2019-07-09,Hong Kong,20.5
+2019-07-09,Honduras,86.0
+2019-07-09,Croatia,22.0
+2019-07-09,Hungary,900.0
+2019-07-09,Indonesia,32000.0
+2019-07-09,India,183.0
+2019-07-09,Israel,17.0
+2019-07-09,Jordan,2.3
+2019-07-09,Japan,390.0
+2019-07-09,South Korea,4500.0
+2019-07-09,Kuwait,1.1
+2019-07-09,Lebanon,6500.0
+2019-07-09,Sri Lanka,640.0
+2019-07-09,Moldova,43.0
+2019-07-09,Mexico,50.0
+2019-07-09,Malaysia,8.85
+2019-07-09,Nicaragua,110.0
+2019-07-09,Norway,42.0
+2019-07-09,New Zealand,6.4
+2019-07-09,Oman,1.21
+2019-07-09,Pakistan,480.0
+2019-07-09,Peru,10.5
+2019-07-09,Philippines,142.0
+2019-07-09,Poland,10.8
+2019-07-09,Qatar,13.0
+2019-07-09,Romania,9.3
+2019-07-09,Russia,130.0
+2019-07-09,Saudi Arabia,13.0
+2019-07-09,Singapore,5.8
+2019-07-09,Sweden,51.0
+2019-07-09,Thailand,119.0
+2019-07-09,Turkey,13.99
+2019-07-09,Taiwan,72.0
+2019-07-09,Ukraine,57.0
+2019-07-09,Uruguay,164.0
+2019-07-09,United States,5.74
+2019-07-09,Vietnam,65000.0
+2019-07-09,South Africa,31.0
+2020-01-14,United Arab Emirates,14.75
+2020-01-14,Argentina,171.0
+2020-01-14,Australia,6.45
+2020-01-14,Azerbaijan,3.95
+2020-01-14,Bahrain,1.4
+2020-01-14,Brazil,19.9
+2020-01-14,Canada,6.77
+2020-01-14,Switzerland,6.5
+2020-01-14,Chile,2640.0
+2020-01-14,China,21.5
+2020-01-14,Colombia,11900.0
+2020-01-14,Costa Rica,2350.0
+2020-01-14,Czech Republic,85.0
+2020-01-14,Denmark,30.0
+2020-01-14,Egypt,42.0
+2020-01-14,Euro area,4.12
+2020-01-14,Britain,3.39
+2020-01-14,Guatemala,25.0
+2020-01-14,Hong Kong,20.5
+2020-01-14,Honduras,87.0
+2020-01-14,Croatia,22.0
+2020-01-14,Hungary,900.0
+2020-01-14,Indonesia,33000.0
+2020-01-14,India,188.0
+2020-01-14,Israel,17.0
+2020-01-14,Jordan,2.3
+2020-01-14,Japan,390.0
+2020-01-14,South Korea,4500.0
+2020-01-14,Kuwait,1.1
+2020-01-14,Lebanon,6500.0
+2020-01-14,Sri Lanka,580.0
+2020-01-14,Moldova,45.0
+2020-01-14,Mexico,50.0
+2020-01-14,Malaysia,9.5
+2020-01-14,Nicaragua,120.0
+2020-01-14,Norway,53.0
+2020-01-14,New Zealand,6.5
+2020-01-14,Oman,1.155
+2020-01-14,Pakistan,520.0
+2020-01-14,Peru,11.9
+2020-01-14,Philippines,142.0
+2020-01-14,Poland,11.0
+2020-01-14,Qatar,13.0
+2020-01-14,Romania,9.5
+2020-01-14,Russia,135.0
+2020-01-14,Saudi Arabia,13.0
+2020-01-14,Singapore,5.9
+2020-01-14,Sweden,51.5
+2020-01-14,Thailand,115.0
+2020-01-14,Turkey,12.99
+2020-01-14,Taiwan,72.0
+2020-01-14,Ukraine,57.0
+2020-01-14,Uruguay,179.0
+2020-01-14,United States,5.67
+2020-01-14,Vietnam,66000.0
+2020-01-14,South Africa,31.0
